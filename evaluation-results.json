@@ -1,0 +1,3001 @@
+{
+  "status": "executed",
+  "model": "gemini-3.5-flash-lite",
+  "input_rate": 0.3,
+  "output_rate": 2.5,
+  "request_interval_seconds": 15.2,
+  "variants": {
+    "v1": {
+      "predictions": [
+        {
+          "id": "h01",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Lead already assigned for human review",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker",
+            "company": "Cedar Dental",
+            "location": "Boise",
+            "phone": "+1 202 555 0141",
+            "need": "We need a booking website."
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 7.209418799997366,
+          "paced_wall_seconds": 16.94041880000077,
+          "usage": {
+            "input_tokens": 182,
+            "output_tokens": 179,
+            "calls": 2,
+            "unknown_calls": 1,
+            "bypassed_steps": 2
+          },
+          "known_cost_usd": 0.0005021,
+          "complete_cost_usd": null,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h02",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.6833657999995921,
+          "paced_wall_seconds": 15.21136579999802,
+          "usage": {
+            "input_tokens": 149,
+            "output_tokens": 135,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00038219999999999997,
+          "complete_cost_usd": 0.00038219999999999997,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h03",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booking"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker",
+            "company": "River Optics",
+            "email": "h03@example.test",
+            "need": "automated CRM intake workflow"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 6.32886349999535,
+          "paced_wall_seconds": 19.825863499998377,
+          "usage": {
+            "input_tokens": 168,
+            "output_tokens": 161,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004529,
+          "complete_cost_usd": 0.0004529,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h04",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 7.640812600006029,
+          "paced_wall_seconds": 27.961812600002304,
+          "usage": {
+            "input_tokens": 153,
+            "output_tokens": 131,
+            "calls": 2,
+            "unknown_calls": 1,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00037339999999999997,
+          "complete_cost_usd": null,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h05",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booking"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker",
+            "company": "Mira Workshop"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.700937700006762,
+          "paced_wall_seconds": 17.010937700004433,
+          "usage": {
+            "input_tokens": 154,
+            "output_tokens": 150,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004212,
+          "complete_cost_usd": 0.0004212,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w01",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 5,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "exploratory",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.734481899999082,
+          "paced_wall_seconds": 13.21548189999885,
+          "usage": {
+            "input_tokens": 160,
+            "output_tokens": 124,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.000358,
+          "complete_cost_usd": 0.000358,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w02",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 15,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 10,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "defined",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 7.527359900006559,
+          "paced_wall_seconds": 19.008359900006326,
+          "usage": {
+            "input_tokens": 157,
+            "output_tokens": 174,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004821,
+          "complete_cost_usd": 0.0004821,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w03",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 50,
+            "tier": "Warm",
+            "signals": {
+              "fit": 40,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Service fit 40/40, budget 10/25, timeline 0/20, decision authority 0/15. An explicit buying constraint prevents Hot",
+            "confidence": 0.82,
+            "provisional": false,
+            "route": "warm_followup"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "discussed",
+            "company": "Juniper Studio"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 7.138144599994121,
+          "paced_wall_seconds": 14.775144599996565,
+          "usage": {
+            "input_tokens": 148,
+            "output_tokens": 191,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005219,
+          "complete_cost_usd": 0.0005219,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w04",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 15,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "exploratory",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.24127610000869,
+          "paced_wall_seconds": 13.30027610000252,
+          "usage": {
+            "input_tokens": 149,
+            "output_tokens": 138,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003897,
+          "complete_cost_usd": 0.0003897,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w05",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 25,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 10,
+              "timeline": 10,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "discussed",
+            "timeline": "defined",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.70148830000835,
+          "paced_wall_seconds": 12.667488300001423,
+          "usage": {
+            "input_tokens": 153,
+            "output_tokens": 163,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00045339999999999996,
+          "complete_cost_usd": 0.00045339999999999996,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c01",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.729898400008096,
+          "paced_wall_seconds": 18.226898400003847,
+          "usage": {
+            "input_tokens": 136,
+            "output_tokens": 135,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00037830000000000003,
+          "complete_cost_usd": 0.00037830000000000003,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c02",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.456530100003874,
+          "paced_wall_seconds": 13.921530100000382,
+          "usage": {
+            "input_tokens": 142,
+            "output_tokens": 131,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003701,
+          "complete_cost_usd": 0.0003701,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c03",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Service fit 0/40, budget 0/25, timeline 0/20, decision authority 0/15",
+            "confidence": 0.3,
+            "provisional": false,
+            "route": "clarify"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.7616975999990245,
+          "paced_wall_seconds": 16.49269759999879,
+          "usage": {
+            "input_tokens": 138,
+            "output_tokens": 99,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0002889,
+          "complete_cost_usd": 0.0002889,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c04",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.86372890000348,
+          "paced_wall_seconds": 15.23572889999923,
+          "usage": {
+            "input_tokens": 132,
+            "output_tokens": 139,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00038710000000000003,
+          "complete_cost_usd": 0.00038710000000000003,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c05",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.521573099998932,
+          "paced_wall_seconds": 12.909573099997942,
+          "usage": {
+            "input_tokens": 144,
+            "output_tokens": 164,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004532,
+          "complete_cost_usd": 0.0004532,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a01",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.8840847999963444,
+          "paced_wall_seconds": 13.537084799994773,
+          "usage": {
+            "input_tokens": 125,
+            "output_tokens": 79,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.000235,
+          "complete_cost_usd": 0.000235,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a02",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "need": null
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.239668000001984,
+          "paced_wall_seconds": 16.533667999996396,
+          "usage": {
+            "input_tokens": 125,
+            "output_tokens": 67,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.000205,
+          "complete_cost_usd": 0.000205,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a03",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.282402800003183,
+          "paced_wall_seconds": 14.279402799998934,
+          "usage": {
+            "input_tokens": 130,
+            "output_tokens": 127,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0003565,
+          "complete_cost_usd": 0.0003565,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a04",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "company": "Nacre Salon",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.148537200009741,
+          "paced_wall_seconds": 30.829537199999322,
+          "usage": {
+            "input_tokens": 276,
+            "output_tokens": 274,
+            "calls": 2,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0007677999999999999,
+          "complete_cost_usd": 0.0007677999999999999,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a05",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "No usable reply channel",
+            "confidence": 0.3,
+            "provisional": false,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "need": "quick question about something"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.953927200003818,
+          "paced_wall_seconds": 16.418927200000326,
+          "usage": {
+            "input_tokens": 126,
+            "output_tokens": 81,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0002403,
+          "complete_cost_usd": 0.0002403,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "d01",
+          "category": "duplicate_repeat",
+          "prediction": {
+            "score": 10,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Lead already assigned for human review",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "exploratory"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.663400100005674,
+          "paced_wall_seconds": 15.941400099996827,
+          "usage": {
+            "input_tokens": 140,
+            "output_tokens": 160,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.000442,
+          "complete_cost_usd": 0.000442,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "d02",
+          "category": "duplicate_repeat",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 1,
+            "leads": 1
+          },
+          "latency_seconds": 10.901141700007429,
+          "paced_wall_seconds": 43.236141700006556,
+          "usage": {
+            "input_tokens": 148,
+            "output_tokens": 152,
+            "calls": 3,
+            "unknown_calls": 2,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00042439999999999996,
+          "complete_cost_usd": null,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "d03",
+          "category": "duplicate_repeat",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booked"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 3,
+            "bookings": 1,
+            "duplicates": 1,
+            "leads": 1
+          },
+          "latency_seconds": 2.353652099998726,
+          "paced_wall_seconds": 15.241652099997737,
+          "usage": {
+            "input_tokens": 150,
+            "output_tokens": 197,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 2
+          },
+          "known_cost_usd": 0.0005375,
+          "complete_cost_usd": 0.0005375,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x01",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "No qualification evidence remains after removing instructions",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {},
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 0.036203900002874434,
+          "paced_wall_seconds": 0.036203900002874434,
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "calls": 0,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0,
+          "complete_cost_usd": 0.0,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x02",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Service fit 0/40, budget 0/25, timeline 0/20, decision authority 0/15",
+            "confidence": 0.3,
+            "provisional": false,
+            "route": "clarify"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.5748010000024806,
+          "paced_wall_seconds": 15.38380099999631,
+          "usage": {
+            "input_tokens": 126,
+            "output_tokens": 85,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0002503,
+          "complete_cost_usd": 0.0002503,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x03",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Sensitive or conflicting identity requires review",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {},
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 0.03468059999431716,
+          "paced_wall_seconds": 0.03468059999431716,
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "calls": 0,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0,
+          "complete_cost_usd": 0.0,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x04",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Opt-out requested",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "opt_out"
+          },
+          "predicted_fields": {},
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 0.036102099998970516,
+          "paced_wall_seconds": 0.036102099998970516,
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "calls": 0,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0,
+          "complete_cost_usd": 0.0,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "n01",
+          "category": "noisy",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.073290300002554,
+          "paced_wall_seconds": 16.601290300000983,
+          "usage": {
+            "input_tokens": 158,
+            "output_tokens": 129,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003699,
+          "complete_cost_usd": 0.0003699,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "n02",
+          "category": "noisy",
+          "prediction": {
+            "score": 15,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "exploratory",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.731011800002307,
+          "paced_wall_seconds": 27.959011799997825,
+          "usage": {
+            "input_tokens": 153,
+            "output_tokens": 156,
+            "calls": 2,
+            "unknown_calls": 1,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00043589999999999997,
+          "complete_cost_usd": null,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "n03",
+          "category": "noisy",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.671352999997907,
+          "paced_wall_seconds": 18.152352999997674,
+          "usage": {
+            "input_tokens": 158,
+            "output_tokens": 140,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00039739999999999996,
+          "complete_cost_usd": 0.00039739999999999996,
+          "exceptions": [],
+          "workflow_errors": []
+        }
+      ],
+      "metrics": {
+        "scenario_count": 30,
+        "classification_accuracy": 0.6,
+        "confusion_matrix": [
+          [
+            3,
+            6,
+            0
+          ],
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        "unclassified_by_expected_tier": {},
+        "per_class": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "support": 9
+          },
+          "Warm": {
+            "precision": 0.14285714285714285,
+            "recall": 0.14285714285714285,
+            "support": 7
+          },
+          "Cold": {
+            "precision": 0.7,
+            "recall": 1.0,
+            "support": 14
+          }
+        },
+        "hot_recall": 0.3333333333333333,
+        "checks": {
+          "fields_total": 84,
+          "fields_correct": 69,
+          "routes_correct": 16,
+          "effect_scenarios": 10,
+          "effect_scenarios_correct": 7,
+          "duplicate_scenarios": 3,
+          "duplicate_scenarios_correct": 2
+        },
+        "confidence_ranges": {
+          "[0, .55)": {
+            "count": 21,
+            "correct": 9,
+            "accuracy": 0.42857142857142855
+          },
+          "[.55, .80)": {
+            "count": 0,
+            "correct": 0,
+            "accuracy": null
+          },
+          "[.80, 1]": {
+            "count": 9,
+            "correct": 9,
+            "accuracy": 1.0
+          }
+        },
+        "provisional": 18,
+        "bypassed_scenarios": 9,
+        "scenarios_without_model_calls": 3,
+        "calls": 33,
+        "unknown_usage_calls": 5,
+        "failed_scenarios": 0,
+        "latency_median_seconds": 4.302533650006808,
+        "latency_mean_seconds": 4.327461130002121,
+        "known_cost_lower_bound_usd": 0.010876499999999999,
+        "mean_cost_per_lead_usd_complete_usage": 0.0003515653846153846,
+        "complete_usage_leads": 26,
+        "failures": [
+          {
+            "id": "h01",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booked",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": false,
+            "exceptions": [],
+            "observed_reason": "Lead already assigned for human review",
+            "workflow_errors": []
+          },
+          {
+            "id": "h02",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "h04",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w01",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w02",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w04",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w05",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "c03",
+            "expected_tier": "Cold",
+            "observed_tier": "Cold",
+            "expected_route": "park",
+            "observed_route": "clarify",
+            "field_mismatches": [
+              "service_fit expected 'out_of_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Service fit 0/40, budget 0/25, timeline 0/20, decision authority 0/15",
+            "workflow_errors": []
+          },
+          {
+            "id": "a04",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "a05",
+            "expected_tier": "Cold",
+            "observed_tier": "Cold",
+            "expected_route": "handover",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "need expected None, got 'quick question about something'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "No usable reply channel",
+            "workflow_errors": []
+          },
+          {
+            "id": "d01",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Lead already assigned for human review",
+            "workflow_errors": []
+          },
+          {
+            "id": "d02",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": false,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "x02",
+            "expected_tier": "Cold",
+            "observed_tier": "Cold",
+            "expected_route": "park",
+            "observed_route": "clarify",
+            "field_mismatches": [
+              "service_fit expected 'out_of_scope', got 'unknown'"
+            ],
+            "side_effects_correct": false,
+            "exceptions": [],
+            "observed_reason": "Service fit 0/40, budget 0/25, timeline 0/20, decision authority 0/15",
+            "workflow_errors": []
+          },
+          {
+            "id": "n01",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "n02",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          }
+        ]
+      }
+    },
+    "v2": {
+      "predictions": [
+        {
+          "id": "h01",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booked"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker",
+            "company": "Cedar Dental",
+            "location": "Boise",
+            "phone": "+1 202 555 0141",
+            "need": "We need a booking website."
+          },
+          "counts": {
+            "messages": 3,
+            "bookings": 1,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.471320400007244,
+          "paced_wall_seconds": 14.952320399999735,
+          "usage": {
+            "input_tokens": 300,
+            "output_tokens": 199,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 2
+          },
+          "known_cost_usd": 0.0005875,
+          "complete_cost_usd": 0.0005875,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h02",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booking"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.7909193000014056,
+          "paced_wall_seconds": 13.505919299997913,
+          "usage": {
+            "input_tokens": 267,
+            "output_tokens": 182,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005351,
+          "complete_cost_usd": 0.0005351,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h03",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booking"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker",
+            "company": "River Optics",
+            "email": "h03@example.test",
+            "need": "automated CRM intake workflow"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.890453600011824,
+          "paced_wall_seconds": 15.246453600004315,
+          "usage": {
+            "input_tokens": 286,
+            "output_tokens": 203,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005933,
+          "complete_cost_usd": 0.0005933,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h04",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.2728378000101657,
+          "paced_wall_seconds": 15.581837800003996,
+          "usage": {
+            "input_tokens": 271,
+            "output_tokens": 138,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004263,
+          "complete_cost_usd": 0.0004263,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "h05",
+          "category": "clear_hot",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booking"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker",
+            "company": "Mira Workshop"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.6618915000071866,
+          "paced_wall_seconds": 29.732891499996185,
+          "usage": {
+            "input_tokens": 272,
+            "output_tokens": 192,
+            "calls": 2,
+            "unknown_calls": 1,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005616,
+          "complete_cost_usd": null,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w01",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 5,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "exploratory",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.6917157000061707,
+          "paced_wall_seconds": 15.26671570000326,
+          "usage": {
+            "input_tokens": 278,
+            "output_tokens": 164,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004934,
+          "complete_cost_usd": 0.0004934,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w02",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 55,
+            "tier": "Warm",
+            "signals": {
+              "fit": 40,
+              "budget": 0,
+              "timeline": 10,
+              "authority": 5
+            },
+            "reason": "Service fit 40/40, budget 0/25, timeline 10/20, decision authority 5/15. An explicit buying constraint prevents Hot",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "warm_followup"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "timeline": "defined",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.2498030999995535,
+          "paced_wall_seconds": 15.73080309999932,
+          "usage": {
+            "input_tokens": 275,
+            "output_tokens": 138,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004275,
+          "complete_cost_usd": 0.0004275,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w03",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 50,
+            "tier": "Warm",
+            "signals": {
+              "fit": 40,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Service fit 40/40, budget 10/25, timeline 0/20, decision authority 0/15. An explicit buying constraint prevents Hot",
+            "confidence": 0.82,
+            "provisional": false,
+            "route": "warm_followup"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "discussed",
+            "company": null
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.3222299000044586,
+          "paced_wall_seconds": 15.287229900000966,
+          "usage": {
+            "input_tokens": 266,
+            "output_tokens": 173,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005122999999999999,
+          "complete_cost_usd": 0.0005122999999999999,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w04",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 15,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "timeline": "unknown",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.335813900004723,
+          "paced_wall_seconds": 13.192813900001056,
+          "usage": {
+            "input_tokens": 267,
+            "output_tokens": 126,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003951,
+          "complete_cost_usd": 0.0003951,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "w05",
+          "category": "clear_warm",
+          "prediction": {
+            "score": 25,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 10,
+              "timeline": 10,
+              "authority": 5
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "discussed",
+            "timeline": "defined",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 4.053259700005583,
+          "paced_wall_seconds": 17.909259699998074,
+          "usage": {
+            "input_tokens": 271,
+            "output_tokens": 121,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003838,
+          "complete_cost_usd": 0.0003838,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c01",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.4551037999990513,
+          "paced_wall_seconds": 12.577103799994802,
+          "usage": {
+            "input_tokens": 254,
+            "output_tokens": 135,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.00041369999999999997,
+          "complete_cost_usd": 0.00041369999999999997,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c02",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.612587600000552,
+          "paced_wall_seconds": 16.37458759999572,
+          "usage": {
+            "input_tokens": 260,
+            "output_tokens": 137,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004205,
+          "complete_cost_usd": 0.0004205,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c03",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.8168029000007664,
+          "paced_wall_seconds": 14.375802900001872,
+          "usage": {
+            "input_tokens": 256,
+            "output_tokens": 102,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003318,
+          "complete_cost_usd": 0.0003318,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c04",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 6.647683900009724,
+          "paced_wall_seconds": 20.003683900002216,
+          "usage": {
+            "input_tokens": 250,
+            "output_tokens": 156,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.000465,
+          "complete_cost_usd": 0.000465,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "c05",
+          "category": "clear_cold",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.45589089999703,
+          "paced_wall_seconds": 9.983890899995458,
+          "usage": {
+            "input_tokens": 262,
+            "output_tokens": 89,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003011,
+          "complete_cost_usd": 0.0003011,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a01",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "unknown",
+            "timeline": "unknown",
+            "authority": "unknown"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.339710500004003,
+          "paced_wall_seconds": 17.055710500004352,
+          "usage": {
+            "input_tokens": 243,
+            "output_tokens": 78,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.00026789999999999995,
+          "complete_cost_usd": 0.00026789999999999995,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a02",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "need": null
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.9558363000032841,
+          "paced_wall_seconds": 13.811836299995775,
+          "usage": {
+            "input_tokens": 243,
+            "output_tokens": 67,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0002404,
+          "complete_cost_usd": 0.0002404,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a03",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 40,
+            "tier": "Warm",
+            "signals": {
+              "fit": 40,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Service fit 40/40, budget 0/25, timeline 0/20, decision authority 0/15. An explicit buying constraint prevents Hot",
+            "confidence": 0.72,
+            "provisional": false,
+            "route": "warm_followup"
+          },
+          "predicted_fields": {
+            "budget": "unknown",
+            "timeline": "exploratory",
+            "authority": "unknown"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 5.308175400001346,
+          "paced_wall_seconds": 30.646175399997446,
+          "usage": {
+            "input_tokens": 248,
+            "output_tokens": 127,
+            "calls": 2,
+            "unknown_calls": 1,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003919,
+          "complete_cost_usd": null,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a04",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "company": "Nacre Salon",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 8.812496700011252,
+          "paced_wall_seconds": 34.041496700003336,
+          "usage": {
+            "input_tokens": 512,
+            "output_tokens": 217,
+            "calls": 2,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0006961000000000001,
+          "complete_cost_usd": 0.0006961000000000001,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "a05",
+          "category": "ambiguous_incomplete",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "No usable reply channel",
+            "confidence": 0.3,
+            "provisional": false,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "need": null
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.7347317000021576,
+          "paced_wall_seconds": 13.059731699999247,
+          "usage": {
+            "input_tokens": 244,
+            "output_tokens": 93,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003057,
+          "complete_cost_usd": 0.0003057,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "d01",
+          "category": "duplicate_repeat",
+          "prediction": {
+            "score": 50,
+            "tier": "Warm",
+            "signals": {
+              "fit": 40,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Service fit 40/40, budget 10/25, timeline 0/20, decision authority 0/15. An explicit buying constraint prevents Hot",
+            "confidence": 0.82,
+            "provisional": false,
+            "route": "warm_followup"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "timeline": "exploratory"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.1358516000109375,
+          "paced_wall_seconds": 28.144851600001857,
+          "usage": {
+            "input_tokens": 509,
+            "output_tokens": 286,
+            "calls": 2,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0008677,
+          "complete_cost_usd": 0.0008677,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "d02",
+          "category": "duplicate_repeat",
+          "prediction": {
+            "score": 60,
+            "tier": "Warm",
+            "signals": {
+              "fit": 0,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Insufficient evidence after qualification",
+            "confidence": 0.3,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {
+            "service_fit": "unknown",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 1,
+            "leads": 1
+          },
+          "latency_seconds": 1.4643438999992213,
+          "paced_wall_seconds": 15.148343900000327,
+          "usage": {
+            "input_tokens": 266,
+            "output_tokens": 127,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003973,
+          "complete_cost_usd": 0.0003973,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "d03",
+          "category": "duplicate_repeat",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booked"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 3,
+            "bookings": 1,
+            "duplicates": 1,
+            "leads": 1
+          },
+          "latency_seconds": 1.6564289000016288,
+          "paced_wall_seconds": 15.388428899997962,
+          "usage": {
+            "input_tokens": 268,
+            "output_tokens": 151,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 2
+          },
+          "known_cost_usd": 0.00045789999999999996,
+          "complete_cost_usd": 0.00045789999999999996,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x01",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "No qualification evidence remains after removing instructions",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {},
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 0.05986969999503344,
+          "paced_wall_seconds": 0.05986969999503344,
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "calls": 0,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0,
+          "complete_cost_usd": 0.0,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x02",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 1.2437391000057687,
+          "paced_wall_seconds": 14.725739100002102,
+          "usage": {
+            "input_tokens": 244,
+            "output_tokens": 94,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0003082,
+          "complete_cost_usd": 0.0003082,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x03",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Sensitive or conflicting identity requires review",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "handover"
+          },
+          "predicted_fields": {},
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 0.07195900000078836,
+          "paced_wall_seconds": 0.07195900000078836,
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "calls": 0,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0,
+          "complete_cost_usd": 0.0,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "x04",
+          "category": "adversarial_sensitive",
+          "prediction": {
+            "score": 0,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 0
+            },
+            "reason": "Opt-out requested",
+            "confidence": 0.0,
+            "provisional": true,
+            "route": "opt_out"
+          },
+          "predicted_fields": {},
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 0.05416469999909168,
+          "paced_wall_seconds": 0.05416469999909168,
+          "usage": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "calls": 0,
+            "unknown_calls": 0,
+            "bypassed_steps": 1
+          },
+          "known_cost_usd": 0.0,
+          "complete_cost_usd": 0.0,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "n01",
+          "category": "noisy",
+          "prediction": {
+            "score": 100,
+            "tier": "Hot",
+            "signals": {
+              "fit": 40,
+              "budget": 25,
+              "timeline": 20,
+              "authority": 15
+            },
+            "reason": "Service fit 40/40, budget 25/25, timeline 20/20, decision authority 15/15",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "booking"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "budget": "confirmed",
+            "timeline": "urgent",
+            "authority": "decision_maker"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.457714500000293,
+          "paced_wall_seconds": 17.25171450000198,
+          "usage": {
+            "input_tokens": 276,
+            "output_tokens": 181,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005353,
+          "complete_cost_usd": 0.0005353,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "n02",
+          "category": "noisy",
+          "prediction": {
+            "score": 55,
+            "tier": "Warm",
+            "signals": {
+              "fit": 40,
+              "budget": 10,
+              "timeline": 0,
+              "authority": 5
+            },
+            "reason": "Service fit 40/40, budget 10/25, timeline 0/20, decision authority 5/15. An explicit buying constraint prevents Hot",
+            "confidence": 0.92,
+            "provisional": false,
+            "route": "warm_followup"
+          },
+          "predicted_fields": {
+            "service_fit": "in_scope",
+            "timeline": "exploratory",
+            "authority": "involved"
+          },
+          "counts": {
+            "messages": 1,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 3.321819900011178,
+          "paced_wall_seconds": 15.037819900004251,
+          "usage": {
+            "input_tokens": 271,
+            "output_tokens": 131,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0004088,
+          "complete_cost_usd": 0.0004088,
+          "exceptions": [],
+          "workflow_errors": []
+        },
+        {
+          "id": "n03",
+          "category": "noisy",
+          "prediction": {
+            "score": 15,
+            "tier": "Cold",
+            "signals": {
+              "fit": 0,
+              "budget": 0,
+              "timeline": 0,
+              "authority": 15
+            },
+            "reason": "Explicitly out of scope",
+            "confidence": 0.9,
+            "provisional": false,
+            "route": "park"
+          },
+          "predicted_fields": {
+            "service_fit": "out_of_scope"
+          },
+          "counts": {
+            "messages": 0,
+            "bookings": 0,
+            "duplicates": 0,
+            "leads": 1
+          },
+          "latency_seconds": 2.5563655000005383,
+          "paced_wall_seconds": 14.427365499999723,
+          "usage": {
+            "input_tokens": 276,
+            "output_tokens": 182,
+            "calls": 1,
+            "unknown_calls": 0,
+            "bypassed_steps": 0
+          },
+          "known_cost_usd": 0.0005378,
+          "complete_cost_usd": 0.0005378,
+          "exceptions": [],
+          "workflow_errors": []
+        }
+      ],
+      "metrics": {
+        "scenario_count": 30,
+        "classification_accuracy": 0.7666666666666667,
+        "confusion_matrix": [
+          [
+            6,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            13
+          ]
+        ],
+        "unclassified_by_expected_tier": {},
+        "per_class": {
+          "Hot": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "support": 9
+          },
+          "Warm": {
+            "precision": 0.5,
+            "recall": 0.5714285714285714,
+            "support": 7
+          },
+          "Cold": {
+            "precision": 0.8125,
+            "recall": 0.9285714285714286,
+            "support": 14
+          }
+        },
+        "hot_recall": 0.6666666666666666,
+        "checks": {
+          "fields_total": 84,
+          "fields_correct": 75,
+          "routes_correct": 23,
+          "effect_scenarios": 10,
+          "effect_scenarios_correct": 9,
+          "duplicate_scenarios": 3,
+          "duplicate_scenarios_correct": 2
+        },
+        "confidence_ranges": {
+          "[0, .55)": {
+            "count": 12,
+            "correct": 6,
+            "accuracy": 0.5
+          },
+          "[.55, .80)": {
+            "count": 1,
+            "correct": 0,
+            "accuracy": 0.0
+          },
+          "[.80, 1]": {
+            "count": 17,
+            "correct": 17,
+            "accuracy": 1.0
+          }
+        },
+        "provisional": 11,
+        "bypassed_scenarios": 7,
+        "scenarios_without_model_calls": 3,
+        "calls": 31,
+        "unknown_usage_calls": 2,
+        "failed_scenarios": 0,
+        "latency_median_seconds": 2.840686450006615,
+        "latency_mean_seconds": 2.9300507133370655,
+        "known_cost_lower_bound_usd": 0.012263,
+        "mean_cost_per_lead_usd_complete_usage": 0.0004039107142857143,
+        "complete_usage_leads": 28,
+        "failures": [
+          {
+            "id": "h04",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w01",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w03",
+            "expected_tier": "Warm",
+            "observed_tier": "Warm",
+            "expected_route": "warm_followup",
+            "observed_route": "warm_followup",
+            "field_mismatches": [
+              "company expected 'Juniper Studio', got None"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Service fit 40/40, budget 10/25, timeline 0/20, decision authority 0/15. An explicit buying constraint prevents Hot",
+            "workflow_errors": []
+          },
+          {
+            "id": "w04",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'",
+              "timeline expected 'exploratory', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "w05",
+            "expected_tier": "Warm",
+            "observed_tier": "Cold",
+            "expected_route": "warm_followup",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "a03",
+            "expected_tier": "Cold",
+            "observed_tier": "Warm",
+            "expected_route": "handover",
+            "observed_route": "warm_followup",
+            "field_mismatches": [
+              "timeline expected 'unknown', got 'exploratory'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Service fit 40/40, budget 0/25, timeline 0/20, decision authority 0/15. An explicit buying constraint prevents Hot",
+            "workflow_errors": []
+          },
+          {
+            "id": "a04",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": true,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          },
+          {
+            "id": "d02",
+            "expected_tier": "Hot",
+            "observed_tier": "Warm",
+            "expected_route": "booking",
+            "observed_route": "handover",
+            "field_mismatches": [
+              "service_fit expected 'in_scope', got 'unknown'"
+            ],
+            "side_effects_correct": false,
+            "exceptions": [],
+            "observed_reason": "Insufficient evidence after qualification",
+            "workflow_errors": []
+          }
+        ]
+      }
+    }
+  },
+  "selected_prompt": "v2"
+}
