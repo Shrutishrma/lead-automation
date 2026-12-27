@@ -8,8 +8,7 @@ Gemini is used only to interpret the lead's language. Scoring, status transition
 
 ## Links
 
-- **Live Streamlit demo:** Add the verified Streamlit URL here after deployment
-- **Demo video:** Add the public Loom, Drive or YouTube link here
+- **Live Streamlit demo:** [lead-automation-9cxzdf99jlkdcorajnfdiz.streamlit.app](https://lead-automation-9cxzdf99jlkdcorajnfdiz.streamlit.app/) (synthetic data; messages and bookings are simulated)
 - **Evaluation report:** [EVALUATION.md](EVALUATION.md)
 - **Prompt pack:** [PROMPTS.md](PROMPTS.md)
 - **Scoring rubric:** [SCORING.md](SCORING.md)

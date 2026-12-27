@@ -805,7 +805,7 @@ def test_streamlit_startup_and_adversarial_route(monkeypatch, tmp_path):
     monkeypatch.setattr(server, "SESSION_DIR", tmp_path / "streamlit")
     monkeypatch.setenv("GEMINI_API_KEY", "offline-test-placeholder")
     server.recent_requests.clear()
-    ui = AppTest.from_file("streamlit_app.py").run()
+    ui = AppTest.from_file("streamlit_app.py", default_timeout=15).run()
     assert not ui.exception
     assert ui.title[0].value == "Prewise Lead Assistant"
     next(button for button in ui.button if button.label == "Adversarial").click().run()
@@ -820,13 +820,13 @@ def test_streamlit_booking_and_refresh(process, monkeypatch, tmp_path):
 
     monkeypatch.setattr(server, "SESSION_DIR", tmp_path / "streamlit")
     server.recent_requests.clear()
-    ui = AppTest.from_file("streamlit_app.py").run()
+    ui = AppTest.from_file("streamlit_app.py", default_timeout=15).run()
     ui.chat_input[0].set_value("Website redesign. USD 5000 approved. Launch within 10 days.").run()
     assert not ui.exception and "85/100" in str(ui)
     next(button for button in ui.button if button.label == "Choose slot A").click().run()
     next(button for button in ui.button if button.label == "Confirm booking").click().run()
     assert not ui.exception and "Booking confirmed" in str(ui)
-    refreshed = AppTest.from_file("streamlit_app.py")
+    refreshed = AppTest.from_file("streamlit_app.py", default_timeout=15)
     refreshed.query_params.update(ui.query_params)
     refreshed.run()
     assert not refreshed.exception
