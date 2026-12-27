@@ -36,7 +36,7 @@ STYLE = """
 :root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--brand:#4f46e5;--soft:#eef2ff;--ok:#047857;--warn:#b45309;--bad:#b91c1c}
 html,body,[class*="css"],.stApp{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif}
 .stApp{background:linear-gradient(180deg,#f8fafc 0,#fff 320px)}
-.block-container{max-width:1180px;padding:2rem 1.25rem 6rem}
+.block-container{max-width:1180px;padding:4.5rem 1.25rem 6rem}
 h1{font-size:2rem!important;font-weight:750!important;letter-spacing:-.02em;color:var(--ink);padding:0!important}
 .sub{color:var(--muted);font-size:1rem;margin:.1rem 0 .75rem;line-height:1.5}
 .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
@@ -47,7 +47,7 @@ h1{font-size:2rem!important;font-weight:750!important;letter-spacing:-.02em;colo
 .card h3{margin:0 0 .6rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
 .pill{display:inline-block;padding:.15rem .65rem;border-radius:999px;font-size:.78rem;font-weight:650;background:#f1f5f9;color:#334155}
 .pill.Hot{background:#fee2e2;color:var(--bad)}.pill.Warm{background:#ffedd5;color:var(--warn)}.pill.Cold{background:#dbeafe;color:#1d4ed8}
-.pill.Booked{background:#d1fae5;color:var(--ok)}.pill.Handed{background:#ede9fe;color:#6d28d9}
+.pill.Status{background:#eef2ff;color:var(--brand)}.pill.Booked{background:#d1fae5;color:var(--ok)}.pill.Handed{background:#ede9fe;color:#6d28d9}
 .score{font-size:2.4rem;font-weight:780;color:var(--ink);line-height:1}.score small{font-size:1rem;color:var(--muted);font-weight:600}
 .bar{height:8px;border-radius:99px;background:#e2e8f0;overflow:hidden;margin:.25rem 0 .65rem}.bar>i{display:block;height:100%;background:var(--brand);border-radius:99px}
 .row{display:flex;justify-content:space-between;font-size:.85rem;color:#334155}
@@ -56,12 +56,13 @@ h1{font-size:2rem!important;font-weight:750!important;letter-spacing:-.02em;colo
 .field div{color:var(--ink);font-size:.92rem}.field q{display:block;color:var(--muted);font-size:.8rem;font-style:italic;quotes:none;margin-top:.1rem}
 .booking{border:1px solid #a7f3d0;background:#ecfdf5;border-radius:12px;padding:.8rem 1rem;margin-top:.5rem}
 .booking strong{color:var(--ok)}
+.note{border:1px dashed #cbd5e1;background:#f8fafc;border-radius:12px;padding:.6rem .9rem;margin:.4rem 0 .8rem;color:#475569;font-size:.88rem}
 .empty{color:var(--muted);text-align:center;padding:2rem .5rem;font-size:.95rem}
 [data-testid="stChatMessage"]{border-radius:14px;border:1px solid var(--line);background:#fff;padding:.75rem .9rem}
 .stButton>button{border-radius:10px;font-weight:600;min-height:2.6rem;border:1px solid #cbd5e1}
 .stButton>button:hover{border-color:var(--brand);color:var(--brand)}
 [data-testid="stMetric"]{display:none}
-@media(max-width:640px){.block-container{padding:1rem .75rem 6rem}h1{font-size:1.5rem!important}.score{font-size:2rem}}
+@media(max-width:640px){.block-container{padding:4rem .75rem 6rem}h1{font-size:1.5rem!important}.score{font-size:2rem}}
 </style>
 """
 
@@ -143,6 +144,11 @@ if queued:
         send(queued)
 
 booked = None
+NOTES = {
+    "park": "No reply was sent. This enquiry was parked as Cold (for example outside our services: websites, CRM integration and workflow automation), so no outreach follows.",
+    "opt_out": "Opt-out recorded. No further messages will be sent to this lead.",
+    "rate_limited": "No reply was sent because this lead has reached the four-message limit.",
+}
 with chat:
     st.subheader("Conversation")
     if not previous:
@@ -174,6 +180,8 @@ with chat:
             with st.chat_message("assistant"):
                 st.write("This conversation was assigned for human review.")
                 st.caption(stamp)
+        elif not turn["actions"] and turn["route"] in NOTES:
+            st.markdown(f'<div class="note"><b>System note:</b> {NOTES[turn["route"]]}</div>', unsafe_allow_html=True)
 
     reply = None
     if previous and previous["status"] == "Booking" and prompt:
@@ -210,7 +218,7 @@ with crm_panel:
         tier = decision.get("tier") or "Not scored"
         st.metric("Classification", tier)
         status = previous["status"]
-        css = "Handed" if status == "Handed Over" else status if status == "Booked" else tier
+        css = "Handed" if status == "Handed Over" else "Booked" if status == "Booked" else "Status"
         head = (f'<span class="pill {esc(css)}">{esc(status)}</span> <span class="pill {esc(tier)}">{esc(tier)}</span>'
                 f'<span style="float:right;color:#64748b;font-size:.8rem">Lead #{esc(previous["lead_id"])}</span>')
         if decision.get("scored"):
